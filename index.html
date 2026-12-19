@@ -207,17 +207,17 @@
             <div class="app-name">your chat</div>
             <div class="app-desc">リアルタイムチャット</div>
           </a>
-          <a href="mail.html" class="app-tile">
+          <a id="link-mail-1" href="#" class="app-tile">
             <div class="app-icon-box" style="background:linear-gradient(135deg,#1d4ed8,#3b82f6);">✉️</div>
             <div class="app-name">your mail</div>
             <div class="app-desc">専用Webメール</div>
           </a>
-          <a href="schedule.html" class="app-tile">
+          <a id="link-sched-1" href="#" class="app-tile">
             <div class="app-icon-box" style="background:linear-gradient(135deg,#10b981,#059669);">📅</div>
             <div class="app-name">your schedule</div>
             <div class="app-desc">〇△×日程調整</div>
           </a>
-          <a href="memo.html" class="app-tile">
+          <a id="link-memo-1" href="#" class="app-tile">
             <div class="app-icon-box" style="background:linear-gradient(135deg,#f59e0b,#ea580c);">📝</div>
             <div class="app-name">your memo</div>
             <div class="app-desc">共有メモ帳</div>
@@ -243,17 +243,17 @@
       <div class="card">
         <h2>✉️ your mail</h2>
         <p style="font-size:13px;color:var(--text-sub);margin-bottom:12px;line-height:1.5;">5桁番号の専用アドレス（00000@yourmail.ID）で件名・本文付きのメールをやり取りできます。</p>
-        <a href="mail.html" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#1d4ed8,#3b82f6);">your mail を開く</a>
+        <a id="link-mail-2" href="#" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#1d4ed8,#3b82f6);">your mail を開く</a>
       </div>
       <div class="card">
         <h2>📅 your schedule</h2>
         <p style="font-size:13px;color:var(--text-sub);margin-bottom:12px;line-height:1.5;">ログイン不要で候補日の「〇・△・×」を集計し、ベスト候補日を自動判定します。</p>
-        <a href="schedule.html" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#10b981,#059669);">your schedule を開く</a>
+        <a id="link-sched-2" href="#" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#10b981,#059669);">your schedule を開く</a>
       </div>
       <div class="card">
         <h2>📝 your memo</h2>
         <p style="font-size:13px;color:var(--text-sub);margin-bottom:12px;line-height:1.5;">買い物リストやメモを同じ5桁番号の仲間とリアルタイムで共同編集できます。</p>
-        <a href="memo.html" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#f59e0b,#ea580c);">your memo を開く</a>
+        <a id="link-memo-2" href="#" class="btn-submit" style="display:block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#f59e0b,#ea580c);">your memo を開く</a>
       </div>
     </div>
 
@@ -317,11 +317,20 @@
       document.getElementById("fav-icon").href = u;
       document.getElementById("header-logo").src = u;
 
-      const user = "saneyukisugawara0827-creator";
-      const domain = ".github" + ".io";
-      const chatUrl = "https://" + user + domain + "/Your-chat-ver.1.7/";
-      document.getElementById("link-chat-1").href = chatUrl;
-      document.getElementById("link-chat-2").href = chatUrl;
+      const base = "https://saneyukisugawara0827-creator.github" + ".io/";
+      const chatUrl  = base + "Your-chat-ver.1.7/";
+      const mailUrl  = base + "Your-mail/";
+      const schedUrl = base + "your-schedule/";
+      const memoUrl  = base + "Your-memo/";
+
+      document.getElementById("link-chat-1").href  = chatUrl;
+      document.getElementById("link-chat-2").href  = chatUrl;
+      document.getElementById("link-mail-1").href  = mailUrl;
+      document.getElementById("link-mail-2").href  = mailUrl;
+      document.getElementById("link-sched-1").href = schedUrl;
+      document.getElementById("link-sched-2").href = schedUrl;
+      document.getElementById("link-memo-1").href  = memoUrl;
+      document.getElementById("link-memo-2").href  = memoUrl;
     })();
 
     document.querySelectorAll(".nav-btn").forEach(btn => {
